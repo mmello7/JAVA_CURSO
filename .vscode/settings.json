@@ -3,5 +3,12 @@
     "java.project.outputPath": "bin",
     "java.project.referencedLibraries": [
         "lib/**/*.jar"
-    ]
+    ],
+    "editor.quickSuggestions": {
+
+
+        "other": "offWhenInlineCompletions",
+        "comments": "off",
+        "strings": "off"
+    }
 }
